@@ -1,4 +1,4 @@
-# EventSync - Privacy Policy
+# GigSyncSync - Privacy Policy
 
 **Effective Date:** December 29, 2025  
 **Last Updated:** December 29, 2025
@@ -7,7 +7,7 @@
 
 ## Introduction
 
-EventSync ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use the EventSync mobile application.
+GigSync ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use the EventSync mobile application.
 
 ---
 
@@ -101,17 +101,17 @@ You have the right to:
 
 ## Children's Privacy
 
-EventSync is **NOT** intended for users under 13 years of age. We do not knowingly collect data from children under 13. If we discover that a child under 13 has provided us with personal information, we will delete it immediately.
+GigSync is **NOT** intended for users under 13 years of age. We do not knowingly collect data from children under 13. If we discover that a child under 13 has provided us with personal information, we will delete it immediately.
 
 ---
 
 ## International Users
 
-EventSync is available worldwide. Your data may be transferred to and stored on servers in:
+GigSync is available worldwide. Your data may be transferred to and stored on servers in:
 - **United States** (Firebase/Google Cloud primary region)
 - **European Union** (if selected as your Firebase region)
 
-By using EventSync, you consent to the transfer of your data to these regions.
+By using GigSync, you consent to the transfer of your data to these regions.
 
 ---
 
@@ -130,15 +130,15 @@ Continued use of EventSync after changes constitutes acceptance of the updated p
 
 If you have questions or concerns about this Privacy Policy, contact us:
 
-**Email:** privacy@eventsync.app  
-**Support:** support@eventsync.app  
+**Email:** japanacmusic@hotmail.com  
+**Support:** https://www.instagram.com/gigsync.app
 **Developer:** Ivan Stevanović  
 
 ---
 
 ## Compliance
 
-EventSync complies with:
+GigSync complies with:
 - **GDPR** (General Data Protection Regulation - EU)
 - **CCPA** (California Consumer Privacy Act - USA)
 - **Apple App Store Guidelines**
@@ -148,7 +148,7 @@ EventSync complies with:
 
 ## Third-Party Services
 
-EventSync uses the following third-party services:
+GigSync uses the following third-party services:
 
 ### Firebase (Google)
 - **Services:** Authentication, Database, Storage, Cloud Messaging
@@ -157,7 +157,7 @@ EventSync uses the following third-party services:
 
 ---
 
-**By using EventSync, you agree to this Privacy Policy.**
+**By using GigSync, you agree to this Privacy Policy.**
 
 ---
 
