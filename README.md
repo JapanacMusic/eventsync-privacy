@@ -157,6 +157,24 @@ GigSync uses the following third-party services:
 
 ---
 
+## Account Deletion
+
+Users can request deletion of their account and all associated data at any time.
+
+To delete your account:
+1. Send an email to japanacmusic@hotmail.com
+2. Include your registered email address in the request
+3. We will delete your account and all associated data within 30 days
+
+When you delete your account, we will permanently remove:
+- Your profile information
+- All messages and chat history
+- Events you created
+- Any uploaded images or files
+- All other personal data associated with your account
+
+---
+
 **By using GigSync, you agree to this Privacy Policy.**
 
 ---
